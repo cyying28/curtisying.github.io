@@ -36,7 +36,7 @@
         "role": "AI and Software Engineer Intern",
         "location": "Plymouth, MN",
         "date": "May - August 2025",
-        "description": "Designed and built AI inventory assistant using MCP and LangChain to find root causes of supply chain issues, **reducing issue resolution time by 60%** at Chick-fil-A",
+        "description": "Designed and built AI inventory assistant using MCP and LangChain to find root causes of supply chain issues, **reducing issue resolution time by 60%** at major Quick-Service Restaurant Chain",
         "logo": "/logos/new_horizon.jpeg"
     },
     {
@@ -44,7 +44,7 @@
         "role": "Modeling and Software Engineer Intern",
         "location": "Plymouth, MN",
         "date": "June 2023 - August 2024",
-        "description": "Developed custom queueing algorithm to manage delivery scheduling to warehouses, **saving Chick-fil-A 12 hours per week** in planning (published in peer-reviewed journal IJORIS)",
+        "description": "Developed custom queueing algorithm to manage delivery scheduling to warehouses, **saving 12 hours per week** in planning for a major Quick-Service Restaurant Chain (published in peer-reviewed journal IJORIS)",
         "logo": "/logos/new_horizon.jpeg"
     }
 ]
